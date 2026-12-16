@@ -1,142 +1,197 @@
-<div align="center">
+ <div align="center">
 
-# <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="45px"> **WELCOME TO MY GITHUB!** <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="45px">
+# SAMRUDDHI ATUL RANMODE
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A855F7&center=true&vCenter=true&width=940&lines=I'm+Samruddhi+Atul+Ranmode;Computer+Engineering+Student;Full-Stack+MERN+Developer;AI+%26+ML+Enthusiast;Cloud+Computing+Developer)](https://git.io/typing-svg)
+### AZURE CLOUD ENGINEERING · AI/ML · FULL-STACK DEVELOPMENT
 
-<img src="https://komarev.com/ghpvc/?username=samruddhiar2004&label=Profile%20views&color=0e75b6&style=flat-square" alt="profile views" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+Cloud-Native+Applications;Engineering+Data-Driven+Systems;Exploring+Azure+%26+AI+Infrastructure;From+Geospatial+Data+to+IoT+Analytics" />
 
-</div>
-
----
-
-## 🤝 Connect with Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samruddhi-ranmode)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/samruddhi_ar)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/its.behindthemic)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samruddhiar2004)
+[![GitHub](https://img.shields.io/badge/GitHub-samruddhiar2004-111827?style=flat-square&logo=github)](https://github.com/samruddhiar2004)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/samruddhi-ranmode)
+[![LeetCode](https://img.shields.io/badge/LeetCode-samruddhi__ar-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/samruddhi_ar)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 01 / ENGINEERING PROFILE
 
-🎓 Computer Engineering Student passionate about building scalable applications and exploring the intersection of AI and Cloud Computing
+Computer Engineering | Cloud & Application Development
 
-💻 Full-Stack MERN Developer with hands-on experience in creating responsive and dynamic web applications
+My technical interests sit at the intersection of cloud infrastructure, intelligent applications and data engineering.
 
-🤖 AI & ML Enthusiast diving deep into machine learning models, neural networks, and data-driven solutions
-
-☁️ Cloud Computing Developer leveraging AWS, Google Cloud, and containerization for modern deployments
-
-🚀 Constantly learning, building, and contributing to open-source projects
-
-📫 Always open to collaborating on innovative projects and ideas!
+- **Cloud:** Microsoft Azure, cloud architecture, deployment and infrastructure.
+- **Application Engineering:** MERN stack, Python, REST APIs and backend systems.
+- **Data Systems:** PostgreSQL, geospatial data processing, IoT analytics and visualization.
+- **AI/ML:** Machine learning, data processing and intelligent application development.
+- **Infrastructure:** Docker, Git, GitHub Actions and deployment workflows.
 
 ---
 
-## 💪 LeetCode Practice
+## 02 / TECHNOLOGY ECOSYSTEM
+
+### CLOUD & INFRASTRUCTURE
+
+<p>
+<img src="https://skillicons.dev/icons?i=azure,docker,aws,gcp,linux" />
+</p>
+
+### PROGRAMMING
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js" />
+</p>
+
+### FULL-STACK DEVELOPMENT
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind,vite,bootstrap" />
+</p>
+
+### DATA & DATABASE SYSTEMS
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,firebase,postgres" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+</p>
+
+### AI / MACHINE LEARNING
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
+</p>
+
+### DEVELOPMENT TOOLS
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,jenkins" />
+</p>
+
+---
+
+## 03 / SELECTED ENGINEERING WORK
+
+### 01 — Geospatial Intelligence & KML Processing
+
+**Domain:** Agriculture · Geospatial Data · Cloud Applications
+
+Developing a geospatial workflow centered on farmer, farm and plot data.
+
+- KML-based geographic data ingestion.
+- Farmer → Farm ID → Plot data organization.
+- Geospatial data processing and visualization.
+- PostgreSQL-backed data architecture.
+- Azure infrastructure planning and implementation.
+
+`KML` `PostgreSQL` `Python` `Azure` `Geospatial Data`
+
+---
+
+### 02 — IoT Data Intelligence Platform
+
+**Domain:** IoT · Data Engineering · Cloud Analytics
+
+Developing a platform for historical IoT data storage, processing and dashboard visualization.
+
+- Historical IoT data ingestion.
+- Simulated real-time data generation.
+- Data storage and analytics workflows.
+- Dashboard development and visualization.
+- Azure-based cloud architecture.
+
+`Azure` `IoT` `Python` `Data Analytics` `Dashboards`
+
+---
+
+### 03 — ADT Weather Intelligence
+
+**Domain:** Weather Data · Full-Stack Development
+
+Working on a weather-focused application using weather data and application development technologies.
+
+- Python-based backend development.
+- Frontend and backend integration.
+- Weather data processing.
+- Application architecture and API development.
+
+`Python` `Django` `JavaScript` `Vite` `APIs`
+
+---
+
+### 04 — AI & Machine Learning Systems
+
+**Domain:** Artificial Intelligence · Predictive Analytics
+
+Exploring machine learning workflows and intelligent application development.
+
+- Data preparation and preprocessing.
+- Model development and experimentation.
+- Machine learning algorithms.
+- Data visualization and analysis.
+
+`Python` `TensorFlow` `PyTorch` `Scikit-learn`
+
+---
+
+## 04 / GITHUB ANALYTICS
 
 <div align="center">
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/samruddhi_ar?theme=radical&font=Fira%20Code&ext=heatmap)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samruddhiar2004&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-[![LeetCode Badge](https://img.shields.io/badge/dynamic/json?style=for-the-badge&labelColor=black&color=%23ffa116&label=Solved&query=solvedOverTotal&url=https%3A%2F%2Fleetcode-badge.vercel.app%2Fapi%2Fusers%2Fsamruddhi_ar&logo=leetcode&logoColor=yellow)](https://leetcode.com/samruddhi_ar/)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhiar2004&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=samruddhiar2004&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack
+## 05 / PROBLEM SOLVING
 
-### Languages
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<img src="https://leetcard.jacoblin.cool/samruddhi_ar?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="85%" alt="LeetCode statistics" />
 
-</div>
-
-### Web Development
-<div align="center">
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-</div>
-
-### Database & Cloud
-<div align="center">
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-
-</div>
-
-### AI & Machine Learning
-<div align="center">
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-</div>
-
-### Tools & Platforms
-<div align="center">
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+[![LeetCode](https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/samruddhi_ar)
 
 </div>
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samruddhiar2004&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" width="90%"/>
-</div>
-
----
+## 06 / CONTRIBUTION GRAPH
 
 <div align="center">
 
-## 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/samruddhiar2004/samruddhiar2004/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=samruddhiar2004&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 
 </div>
 
 ---
 
-<div align="center">
-  
-### 💡 "Code is like humor. When you have to explain it, it's bad." – Cory House
+## 07 / CONTRIBUTION SNAKE
 
-**Thank you for visiting my profile! Let's build something amazing together! 🚀**
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/samruddhiar2004/samruddhiar2004/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+
+</div>
+
+---
+
+## 08 / CONNECT
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/samruddhi-ranmode)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/samruddhiar2004)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode)](https://leetcode.com/samruddhi_ar)
 
 </div>
