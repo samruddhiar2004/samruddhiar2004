@@ -1,197 +1,260 @@
  <div align="center">
 
-# SAMRUDDHI ATUL RANMODE
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,40:172554,100:6D28D9&height=220&section=header&text=SAMRUDDHI%20RANMODE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=CLOUD%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL-STACK&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
 
-### AZURE CLOUD ENGINEERING · AI/ML · FULL-STACK DEVELOPMENT
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+Cloud-Native+Applications;Engineering+Data-Driven+Systems;Exploring+Azure+%26+AI+Infrastructure;From+Geospatial+Data+to+IoT+Analytics" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-samruddhiar2004-111827?style=flat-square&logo=github)](https://github.com/samruddhiar2004)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/samruddhi-ranmode)
-[![LeetCode](https://img.shields.io/badge/LeetCode-samruddhi__ar-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/samruddhi_ar)
-
-</div>
-
----
-
-## 01 / ENGINEERING PROFILE
-
-Computer Engineering | Cloud & Application Development
-
-My technical interests sit at the intersection of cloud infrastructure, intelligent applications and data engineering.
-
-- **Cloud:** Microsoft Azure, cloud architecture, deployment and infrastructure.
-- **Application Engineering:** MERN stack, Python, REST APIs and backend systems.
-- **Data Systems:** PostgreSQL, geospatial data processing, IoT analytics and visualization.
-- **AI/ML:** Machine learning, data processing and intelligent application development.
-- **Infrastructure:** Docker, Git, GitHub Actions and deployment workflows.
-
----
-
-## 02 / TECHNOLOGY ECOSYSTEM
-
-### CLOUD & INFRASTRUCTURE
-
-<p>
-<img src="https://skillicons.dev/icons?i=azure,docker,aws,gcp,linux" />
-</p>
-
-### PROGRAMMING
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js" />
-</p>
-
-### FULL-STACK DEVELOPMENT
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind,vite,bootstrap" />
-</p>
-
-### DATA & DATABASE SYSTEMS
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,postgres" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
-</p>
-
-### AI / MACHINE LEARNING
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
-</p>
-
-### DEVELOPMENT TOOLS
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,jenkins" />
-</p>
-
----
-
-## 03 / SELECTED ENGINEERING WORK
-
-### 01 — Geospatial Intelligence & KML Processing
-
-**Domain:** Agriculture · Geospatial Data · Cloud Applications
-
-Developing a geospatial workflow centered on farmer, farm and plot data.
-
-- KML-based geographic data ingestion.
-- Farmer → Farm ID → Plot data organization.
-- Geospatial data processing and visualization.
-- PostgreSQL-backed data architecture.
-- Azure infrastructure planning and implementation.
-
-`KML` `PostgreSQL` `Python` `Azure` `Geospatial Data`
-
----
-
-### 02 — IoT Data Intelligence Platform
-
-**Domain:** IoT · Data Engineering · Cloud Analytics
-
-Developing a platform for historical IoT data storage, processing and dashboard visualization.
-
-- Historical IoT data ingestion.
-- Simulated real-time data generation.
-- Data storage and analytics workflows.
-- Dashboard development and visualization.
-- Azure-based cloud architecture.
-
-`Azure` `IoT` `Python` `Data Analytics` `Dashboards`
-
----
-
-### 03 — ADT Weather Intelligence
-
-**Domain:** Weather Data · Full-Stack Development
-
-Working on a weather-focused application using weather data and application development technologies.
-
-- Python-based backend development.
-- Frontend and backend integration.
-- Weather data processing.
-- Application architecture and API development.
-
-`Python` `Django` `JavaScript` `Vite` `APIs`
-
----
-
-### 04 — AI & Machine Learning Systems
-
-**Domain:** Artificial Intelligence · Predictive Analytics
-
-Exploring machine learning workflows and intelligent application development.
-
-- Data preparation and preprocessing.
-- Model development and experimentation.
-- Machine learning algorithms.
-- Data visualization and analysis.
-
-`Python` `TensorFlow` `PyTorch` `Scikit-learn`
-
----
-
-## 04 / GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samruddhiar2004&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhiar2004&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/samruddhiar2004">
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=900&color=60A5FA&center=true&vCenter=true&width=800&lines=Azure+Cloud+%26+Application+Engineering;Geospatial+Data+%7C+IoT+Analytics;AI+%26+Machine+Learning;Building+Systems+That+Scale" />
+</a>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=samruddhiar2004&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/samruddhiar2004">
+<img src="https://komarev.com/ghpvc/?username=samruddhiar2004&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
+</a>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/samruddhiar2004)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/samruddhi-ranmode)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/samruddhi_ar)
 
 </div>
 
 ---
 
-## 05 / PROBLEM SOLVING
+<div align="center">
+
+### `01` — ENGINEERING IDENTITY
+
+</div>
+
+**Computer Engineering | Cloud Infrastructure | Intelligent Applications**
+
+My work and technical interests revolve around engineering data-intensive applications, cloud-based systems and intelligent software.
+
+| Domain | Engineering focus |
+|:---|:---|
+| ☁️ Cloud | Microsoft Azure, cloud infrastructure, deployment |
+| 🌍 Geospatial | KML processing, geographic data, plot mapping |
+| 📡 IoT | Historical data pipelines, simulated streaming, analytics |
+| 🧠 AI/ML | Machine learning, intelligent applications, data processing |
+| ⚙️ Backend | Python, REST APIs, Node.js, PostgreSQL |
+| 🖥️ Frontend | React, JavaScript, visualization, responsive interfaces |
+
+---
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/samruddhi_ar?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="85%" alt="LeetCode statistics" />
+### `02` — TECHNOLOGY STACK
 
-[![LeetCode](https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/samruddhi_ar)
+</div>
+
+**CLOUD & INFRASTRUCTURE**
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,linux&theme=dark" />
+
+</div>
+
+**LANGUAGES**
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js&theme=dark" />
+
+</div>
+
+**APPLICATION DEVELOPMENT**
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind,vite,bootstrap&theme=dark" />
+
+</div>
+
+**DATABASE & DATA ENGINEERING**
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase&theme=dark" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+
+</div>
+
+**AI / MACHINE LEARNING**
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" />
+
+</div>
+
+**DEVELOPER TOOLING**
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,jenkins&theme=dark" />
 
 </div>
 
 ---
 
-## 06 / CONTRIBUTION GRAPH
+<div align="center">
+
+### `03` — ENGINEERING PROJECTS
+
+*Selected development tracks*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Azure Geospatial Intelligence
+
+**Agriculture · Geographic Data · Cloud**
+
+A geospatial platform focused on farmer and plot data organization.
+
+- KML ingestion and processing
+- Farmer / Farm ID / Plot relationships
+- Geographic data visualization
+- PostgreSQL data architecture
+- Azure-based infrastructure
+
+`KML` `Python` `PostgreSQL` `Azure`
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 IoT Analytics Platform
+
+**IoT · Data Engineering · Analytics**
+
+A data platform for historical IoT information and simulated real-time analytics.
+
+- Historical data storage
+- Simulated live data ingestion
+- Analytics and processing
+- Interactive dashboards
+- Cloud-based architecture
+
+`Azure` `Python` `IoT` `Data Analytics`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌦️ ADT Weather Platform
+
+**Weather Intelligence · Full Stack**
+
+Weather application development and data-driven application workflows.
+
+- Backend development
+- API integration
+- Frontend development
+- Data processing
+- Application deployment workflows
+
+`Python` `Django` `JavaScript` `Vite`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 AI & ML Engineering
+
+**Machine Learning · Data Science**
+
+Exploring intelligent applications and machine learning workflows.
+
+- Data preprocessing
+- Model experimentation
+- Predictive analytics
+- Data visualization
+- Intelligent application development
+
+`Python` `TensorFlow` `PyTorch` `Scikit-learn`
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=samruddhiar2004&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+### `04` — GITHUB ANALYTICS
+
+<img src="https://github-readme-stats.vercel.app/api?username=samruddhiar2004&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhiar2004&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" width="49%" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=samruddhiar2004&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=8B5CF6&currStreakLabel=60A5FA" width="75%" />
 
 </div>
 
 ---
 
-## 07 / CONTRIBUTION SNAKE
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/samruddhiar2004/samruddhiar2004/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+### `05` — PROBLEM SOLVING
+
+<img src="https://leetcard.jacoblin.cool/samruddhi_ar?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="85%" alt="LeetCode dashboard" />
+
+[![LeetCode](https://img.shields.io/badge/OPEN_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/samruddhi_ar)
 
 </div>
 
 ---
 
-## 08 / CONNECT
+<div align="center">
+
+### `06` — CONTRIBUTION ACTIVITY
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=samruddhiar2004&bg_color=0D1117&color=60A5FA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
+
+</div>
+
+---
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/samruddhi-ranmode)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/samruddhiar2004)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode)](https://leetcode.com/samruddhi_ar)
+### `07` — CONTRIBUTION SNAKE
+
+<img src="https://raw.githubusercontent.com/samruddhiar2004/samruddhiar2004/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `08` — FIND ME
+
+<a href="https://www.linkedin.com/in/samruddhi-ranmode">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/samruddhiar2004">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://leetcode.com/samruddhi_ar">
+<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+<a href="https://www.instagram.com/its.behindthemic">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:09090B&height=120&section=footer" width="100%" />
 
 </div>
