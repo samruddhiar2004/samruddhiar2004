@@ -220,13 +220,24 @@ Exploring intelligent applications and machine learning workflows.
 
 ### `06` — CONTRIBUTION ACTIVITY
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=samruddhiar2004&bg_color=0D1117&color=60A5FA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
+
+
+<a href="https://github.com/samruddhiar2004">
+  <img src="https://github-readme-stats.vercel.app/api?username=samruddhiar2004&show_icons=true&theme=tokyonight" width="80%" />
+</a>
+
+<br/>
+
+<a href="https://github.com/samruddhiar2004?tab=overview">
+  VIEW FULL CONTRIBUTION ACTIVITY
+</a>
 
 </div>
 
 ---
 
 <div align="center">
+
 
 ### `07` — CONTRIBUTION SNAKE
 
