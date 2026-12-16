@@ -230,14 +230,11 @@ Exploring intelligent applications and machine learning workflows.
 
 ### `07` — CONTRIBUTION SNAKE
 
-<img src="https://raw.githubusercontent.com/samruddhiar2004/samruddhiar2004/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
-
-</div>
-
----
-
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/samruddhiar2004/samruddhiar2004/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
 ### `08` — FIND ME
 
 <a href="https://www.linkedin.com/in/samruddhi-ranmode">
