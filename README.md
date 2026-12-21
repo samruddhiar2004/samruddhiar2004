@@ -85,7 +85,7 @@ My work and technical interests revolve around engineering data-intensive applic
 
 </div>
 
-**AI / MACHINE LEARNING**
+**AI/MACHINE LEARNING**
 
 <div align="center">
 
