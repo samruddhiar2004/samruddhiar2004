@@ -6,6 +6,8 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=900&color=60A5FA&center=true&vCenter=true&width=800&lines=Azure+Cloud+%26+Application+Engineering;Geospatial+Data+%7C+IoT+Analytics;AI+%26+Machine+Learning;Building+Systems+That+Scale" />
 </a>
 
+
+
 <br/>
 
 <a href="https://github.com/samruddhiar2004">
